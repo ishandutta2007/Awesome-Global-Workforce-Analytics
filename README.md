@@ -52,7 +52,7 @@ The global workforce analytics market is valued at approximately **$2.7B–$2.9B
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted by GitHub stars descending)*
+*(Sorted by GitHub_Stars descending)*
 
 - **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** <a href="https://github.com/grafana/grafana/stargazers"><img src="https://img.shields.io/github/stars/grafana/grafana?style=social&color=white" alt="Stars" /></a>  
   AGPL-3.0 open-source observability and analytics dashboarding platform used by engineering and people-ops teams to visualize global headcount, SLA, and operational workforce metrics.
